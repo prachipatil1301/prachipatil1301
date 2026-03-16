@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Prachi Patil
 
-<!--
-**prachipatil1301/prachipatil1301** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst with skills in:
 
-Here are some ideas to get you started:
+Python  
+SQL  
+Excel  
+Power BI  
+Data Visualization  
+Dashboard Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Product Profitability Dashboard (Streamlit)
+- Superstore Excel Sales Dashboard
+
+
+## LinkedIn
+https://www.linkedin.com/in/prachi-patil-5a3a61392
