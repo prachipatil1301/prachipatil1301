@@ -10,7 +10,6 @@ Data Visualization
 Dashboard Development
 
 ## Projects
-- Product Profitability Dashboard (Streamlit)
 - Superstore Excel Sales Dashboard
 
 
